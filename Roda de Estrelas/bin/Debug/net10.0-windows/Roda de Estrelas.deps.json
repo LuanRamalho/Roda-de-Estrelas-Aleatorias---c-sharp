@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Roda de Estrelas/1.0.0": {
+        "runtime": {
+          "Roda de Estrelas.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Roda de Estrelas/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

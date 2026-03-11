@@ -1,0 +1,14 @@
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Roda de Estrelas\bin\Debug\net10.0-windows\Roda de Estrelas.exe
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Roda de Estrelas\bin\Debug\net10.0-windows\Roda de Estrelas.deps.json
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Roda de Estrelas\bin\Debug\net10.0-windows\Roda de Estrelas.runtimeconfig.json
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Roda de Estrelas\bin\Debug\net10.0-windows\Roda de Estrelas.dll
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Roda de Estrelas\bin\Debug\net10.0-windows\Roda de Estrelas.pdb
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Roda de Estrelas\obj\Debug\net10.0-windows\Roda de Estrelas.GeneratedMSBuildEditorConfig.editorconfig
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Roda de Estrelas\obj\Debug\net10.0-windows\Roda de Estrelas.AssemblyInfoInputs.cache
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Roda de Estrelas\obj\Debug\net10.0-windows\Roda de Estrelas.AssemblyInfo.cs
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Roda de Estrelas\obj\Debug\net10.0-windows\Roda de Estrelas.csproj.CoreCompileInputs.cache
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Roda de Estrelas\obj\Debug\net10.0-windows\Roda de Estrelas.dll
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Roda de Estrelas\obj\Debug\net10.0-windows\refint\Roda de Estrelas.dll
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Roda de Estrelas\obj\Debug\net10.0-windows\Roda de Estrelas.pdb
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Roda de Estrelas\obj\Debug\net10.0-windows\Roda de Estrelas.genruntimeconfig.cache
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Roda de Estrelas\obj\Debug\net10.0-windows\ref\Roda de Estrelas.dll
